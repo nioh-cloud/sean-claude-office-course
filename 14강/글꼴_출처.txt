@@ -1,0 +1,9 @@
+NanumSquareRound: 네이버 나눔글꼴
+https://hangeul.naver.com/font/nanum
+라이선스: https://help.naver.com/service/30016/contents/18088?lang=ko&osType=PC
+
+Pretendard: 길형진
+https://github.com/orioncactus/pretendard
+라이선스: https://raw.githubusercontent.com/orioncactus/pretendard/main/packages/pretendard/dist/LICENSE.txt
+
+글꼴 파일은 수정 없이 배포합니다. 라이선스 전문은 함께 제공한 LICENSE 파일을 확인해 주세요.
